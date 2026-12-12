@@ -1,0 +1,8 @@
+{
+  "scope": "按指定超时启动 TLC 1.7.4 并核对英文完成标记、有效状态数和不变量反例。设置 JAVA、TLA2TOOLS_JAR 可运行真实双模型测试。",
+  "domain": "退出码、通过标记、零或正状态与反例的 16 种组合。",
+  "mutant": [
+    "    if code != 0 || find(text, \"Model checking completed. No error has been found.\") < 0 { return 0; }",
+    "    if code == 1 || find(text, \"Model checking completed. No error has been found.\") < 0 { return 0; }"
+  ]
+}
